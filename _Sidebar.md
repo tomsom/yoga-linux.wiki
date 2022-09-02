@@ -4,4 +4,4 @@
 
 ### [Keyboard Fix](https://github.com/tomsom/yoga-linux/wiki/Keyboard-Fix)
 
-### [GRUB Scaling](https://github.com/tomsom/yoga-linux/wiki/GRUB-Scaling)
+### (WIP) [GRUB Scaling](https://github.com/tomsom/yoga-linux/wiki/GRUB-Scaling)
