@@ -4,7 +4,7 @@
 
 ### [Installation](https://github.com/tomsom/yoga-linux/wiki/Installation)
 
-### [Upgrade to Kernel 6.0/6.1](https://github.com/tomsom/yoga-linux/wiki/Kernel-Upgrade)
+### [Upgrade to Kernel 6.1](https://github.com/tomsom/yoga-linux/wiki/Kernel-Upgrade)
 
 <!-- ### (WIP) [Autorotation](https://github.com/tomsom/yoga-linux/wiki/Autorotation) -->
 
