@@ -2,8 +2,8 @@
 
 ### [Installation](https://github.com/tomsom/yoga-linux/wiki/Installation)
 
-### [Keyboard Fix](https://github.com/tomsom/yoga-linux/wiki/Keyboard-Fix)
+### [Upgrade to Kernel 6.0/6.1](https://github.com/tomsom/yoga-linux/wiki/Keyboard-Fix)
 
-### [Autorotation](https://github.com/tomsom/yoga-linux/wiki/Autorotation)
+<!-- ### (WIP) [Autorotation](https://github.com/tomsom/yoga-linux/wiki/Autorotation) -->
 
-### (WIP) [GRUB Scaling](https://github.com/tomsom/yoga-linux/wiki/GRUB-Scaling)
+<!-- ### (WIP) [GRUB Scaling](https://github.com/tomsom/yoga-linux/wiki/GRUB-Scaling) -->
