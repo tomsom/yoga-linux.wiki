@@ -1,8 +1,17 @@
 # Hello there!
-For now this wiki contains an extensive installation guide for Fedora 36(including full disk encryption and (encrypted) swap partition for hibernation).
+## For now this wiki contains instructions on: 
 ### [🖝 Installation](./Installation)
+For now this wiki contains an extensive installation guide for Fedora 36(including full disk encryption and (encrypted) swap partition for hibernation).
+
 ***
-With Kernel 6.1(or higher) comes support for the keyboard, s2idle and the mic. While waiting for fedora workstation to update to 6.1 it's easy go up manually.
 ### [🖝 Upgrade to Kernel 6.1](./Kernel-Upgrade)
+With Kernel 6.1(or higher) comes support for the keyboard, s2idle and the mic. While waiting for fedora workstation to update to 6.1 it's easy go up manually.
+
+<!--
 ***
-Hibernation(s4 sleep) can also be fixed with a dive in ACPI tables. Although I have not written a guide for it yet. 
+### 🖝 Hibernation
+Hibernation(s4 sleep) can also be fixed with a dive in ACPI tables. Although I have not written a guide for it yet.
+-->
+
+***
+_Also check out the Arch Wiki article on this device [here.](https://wiki.archlinux.org/title/Lenovo_Yoga_7_Gen_7_(14ARB7))_
