@@ -54,10 +54,8 @@ and make it executable:
 _Note: This might come with a risk of damaging the speakers if over amplified_
 
 ```
-cat > /etc/tlp.d/99_fix_yoga_speakers.conf << 'CONF'
-SOUND_POWER_SAVE_ON_AC=0
-SOUND_POWER_SAVE_ON_BAT=0
-SOUND_POWER_SAVE_CONTROLLER=N
+cat > /etc/modprobe.d/alsa-base.conf << 'CONF'
+ options snd_hda_intel power_save=0 power_save_controller=N
 CONF
 ```
 
