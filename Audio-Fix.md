@@ -47,7 +47,7 @@ SOUND_POWER_SAVE_CONTROLLER=N
 CONF
 ```
 
-### Start and reload:
+### Enable, start and reload:
 ```
 systemctl enable --now tlp.service
 systemctl daemon-reload
