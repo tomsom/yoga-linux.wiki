@@ -7,19 +7,19 @@ The fix is explained here: https://github.com/PJungkamp/yoga9-linux/issues/8#iss
 
 `sudo su` and execute following steps:
 
-### Make sure to have i2c-tools installed:
+### Make sure to have i2c-tools and tlp installed:
 
 fedora:
 
-`dnf install i2c-tools`
+`dnf install i2c-tools tlp`
 
 ubuntu:
 
-`apt install i2c-tools`
+`apt install i2c-tools tlp`
 
 arch:
 
-`pacman -S i2c-tools`
+`pacman -S i2c-tools tlp`
 
 ### Create a service to switch to the woofers:
 
@@ -28,24 +28,11 @@ fedora specific:
 cat > /etc/systemd/system/yoga7-bass-speaker-on.service << 'UNIT'
 [Unit]
 Description=yoga7 bass speaker on
-After=rtkit-daemon.service
+After=tlp.service
 [Service]
 ExecStart=/bin/bash -c '/usr/sbin/i2cset -y 3 0x48 0x2 0 && /usr/sbin/i2cset -y 3 0x48 0x3 0'
 [Install]
-WantedBy=multi-user.target
-UNIT
-```
-
-most other distros(i guess..):
-```
-cat > /etc/systemd/system/yoga7-bass-speaker-on.service << 'UNIT'
-[Unit]
-Description=yoga7 bass speaker on
-After=pipewire.service
-[Service]
-ExecStart=/bin/bash -c '/usr/sbin/i2cset -y 3 0x48 0x2 0 && /usr/sbin/i2cset -y 3 0x48 0x3 0'
-[Install]
-WantedBy=pipewire.target
+WantedBy=default.target
 UNIT
 ```
 
@@ -54,13 +41,16 @@ UNIT
 _Note: This might come with a risk of damaging the speakers if over amplified_
 
 ```
-cat > /etc/modprobe.d/alsa-base.conf << 'CONF'
-options snd_hda_intel power_save=0 power_save_controller=N
+cat > /etc/tlp.d/99_fix_yoga_speakers.conf << 'CONF'
+SOUND_POWER_SAVE_ON_AC=0
+SOUND_POWER_SAVE_ON_BAT=0
+SOUND_POWER_SAVE_CONTROLLER=N
 CONF
 ```
 
 ### Start and reload:
-
-`systemctl daemon-reload`
-
-`systemctl enable yoga7-bass-speaker-on.service && systemctl start yoga7-bass-speaker-on.service`
+```
+systemctl enable --now tlp.service
+systemctl daemon-reload
+systemctl enable --now yoga7-bass-speaker-on.service
+```
