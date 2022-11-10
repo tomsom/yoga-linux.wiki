@@ -38,7 +38,7 @@ UNIT
 ### Make sure to have it working after resuming from sleep/hibernation
 
 ```
-cat > /lib/systemd/system-sleep/yoga7_speaker-sleep-fix << 'SH'
+cat > /lib/systemd/system-sleep/yoga7-speaker-sleep-fix << 'SH'
 #!/bin/bash
 if [[ $1 == "post" ]]; then
   /usr/sbin/i2cset -y 3 0x48 0x2 0 && /usr/sbin/i2cset -y 3 0x48 0x3 0
