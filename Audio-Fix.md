@@ -47,7 +47,7 @@ SH
 ```
 and make it executable:
 
-`chmod +x /lib/systemd/system-sleep/yoga7_speaker-sleep-fix`
+`chmod +x /lib/systemd/system-sleep/yoga7_speaker-boot-fix`
 
 ### Disable sound power management:
 
