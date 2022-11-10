@@ -21,10 +21,10 @@ arch:
 
 `pacman -S i2c-tools tlp`
 
-### Create a service to switch to the woofers:
+### Create a service to switch to the woofers on boot:
 
 ```
-cat > /etc/systemd/system/yoga7-bass-speaker-on.service << 'UNIT'
+cat > /etc/systemd/system/yoga7-speaker-boot-fix.service << 'UNIT'
 [Unit]
 Description=yoga7 bass speaker on
 After=tlp.service
@@ -34,6 +34,20 @@ ExecStart=/bin/bash -c '/usr/sbin/i2cset -y 3 0x48 0x2 0 && /usr/sbin/i2cset -y 
 WantedBy=default.target
 UNIT
 ```
+
+### Make sure to have it working after resuming from sleep/hibernation
+
+```
+cat > /lib/systemd/system-sleep/yoga7_speaker-sleep-fix << 'SH'
+#!/bin/bash
+if [[ $1 == "post" ]]; then
+  /usr/sbin/i2cset -y 3 0x48 0x2 0 && /usr/sbin/i2cset -y 3 0x48 0x3 0
+fi
+SH
+```
+and make it executable:
+
+`chmod +x /lib/systemd/system-sleep/yoga7_speaker-sleep-fix`
 
 ### Disable sound power management:
 
