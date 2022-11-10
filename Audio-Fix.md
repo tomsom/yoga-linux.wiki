@@ -47,7 +47,7 @@ SH
 ```
 and make it executable:
 
-`chmod +x /lib/systemd/system-sleep/yoga7_speaker-boot-fix`
+`chmod +x /lib/systemd/system-sleep/yoga7_speaker-sleep-fix`
 
 ### Disable sound power management:
 
@@ -63,5 +63,5 @@ CONF
 ```
 systemctl enable --now tlp.service
 systemctl daemon-reload
-systemctl enable --now yoga7-bass-speaker-on.service
+systemctl enable --now yoga7-speaker-boot-fix.service
 ```
