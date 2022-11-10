@@ -3,6 +3,8 @@ While not perfect this fix will make the audio at least bearable.
 It will switch the audio output from the upper tweeters to the down firing woofers.
 The fix is explained here: https://github.com/PJungkamp/yoga9-linux/issues/8#issuecomment-1265454056
 
+**Unfortunately values set by i2cset seem not to be permanent. If a media stream is stopped it often resets to the default tweeters. If you have know more and have an idea for a more permanent solution pls reach out :) thx**
+
 ## In summary
 
 `sudo su` and execute following steps:
