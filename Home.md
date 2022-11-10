@@ -7,6 +7,10 @@ For now this wiki contains an extensive installation guide for Fedora 36(includi
 ### [🖝 Upgrade to Kernel 6.1](./Kernel-Upgrade)
 With Kernel 6.1(or higher) comes support for the keyboard, s2idle and the mic. While waiting for fedora workstation to update to 6.1 it's easy go up manually.
 
+***
+### [🖝 Audio Fix](./Audio-Fix)
+While not perfect this fix will make the audio at least bearable. It will switch the audio output from the upper tweeters to the down firing woofers.
+
 <!--
 ***
 ### 🖝 Hibernation
