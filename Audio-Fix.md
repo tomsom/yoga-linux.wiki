@@ -23,7 +23,6 @@ arch:
 
 ### Create a service to switch to the woofers:
 
-fedora specific:
 ```
 cat > /etc/systemd/system/yoga7-bass-speaker-on.service << 'UNIT'
 [Unit]
