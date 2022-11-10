@@ -51,7 +51,7 @@ UNIT
 
 ### Disable sound power management:
 
-_This might come with a risk of damaging the speakers if over amplified_
+_Note: This might come with a risk of damaging the speakers if over amplified_
 
 ```
 cat > /etc/modprobe.d/alsa-base.conf << 'CONF'
@@ -59,7 +59,7 @@ options snd_hda_intel power_save=0 power_save_controller=N
 CONF
 ```
 
-Start and reload:
+### Start and reload:
 
 `systemctl daemon-reload`
 
