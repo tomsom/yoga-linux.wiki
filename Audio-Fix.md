@@ -1,4 +1,3 @@
-# Audio Fix
 While not perfect this fix will make the audio at least bearable.
 It will switch the audio output from the upper tweeters to the down firing woofers.
 The fix is explained here: https://github.com/PJungkamp/yoga9-linux/issues/8#issuecomment-1265454056
