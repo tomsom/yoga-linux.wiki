@@ -8,6 +8,6 @@
 
 ### [Audio Fix](https://github.com/tomsom/yoga-linux/wiki/Audio-Fix)
 
-<!-- ### (WIP) [Autorotation](https://github.com/tomsom/yoga-linux/wiki/Autorotation) -->
+### [Autorotation](https://github.com/tomsom/yoga-linux/wiki/Autorotation)
 
 <!-- ### (WIP) [GRUB Scaling](https://github.com/tomsom/yoga-linux/wiki/GRUB-Scaling) -->
