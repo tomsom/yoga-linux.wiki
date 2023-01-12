@@ -22,7 +22,7 @@ arch:
 
 `pacman -S i2c-tools`
 
-### Create a service to switch to the woofers on boot and after sleep:
+### Create a service to switch to the woofers on boot:
 
 ```
 cat > /etc/systemd/system/yoga7-speaker-boot-fix.service << 'UNIT'
@@ -33,6 +33,8 @@ After=graphical.target suspend.target hibernate.target hybrid-sleep.target suspe
 ExecStart=/bin/bash -c '/usr/sbin/i2cset -y 3 0x48 0x2 0 && /usr/sbin/i2cset -y 3 0x48 0x3 0'
 [Install]
 WantedBy=graphical.target suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target
+
+UNIT
 ```
 
 and make it executable:
@@ -54,5 +56,3 @@ CONF
 systemctl daemon-reload
 systemctl enable --now yoga7-speaker-boot-fix.service
 ```
-
-_See also [issue #3](https://github.com/tomsom/yoga-linux/issues/3)_
