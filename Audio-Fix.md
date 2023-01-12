@@ -8,44 +8,33 @@ The fix is explained here: https://github.com/PJungkamp/yoga9-linux/issues/8#iss
 
 `sudo su` and execute following steps:
 
-### Make sure to have i2c-tools and tlp installed:
+### Make sure to have i2c-tools installed:
 
 fedora:
 
-`dnf install i2c-tools tlp`
+`dnf install i2c-tools`
 
 ubuntu:
 
-`apt install i2c-tools tlp`
+`apt install i2c-tools`
 
 arch:
 
-`pacman -S i2c-tools tlp`
+`pacman -S i2c-tools`
 
-### Create a service to switch to the woofers on boot:
+### Create a service to switch to the woofers on boot and after sleep:
 
 ```
 cat > /etc/systemd/system/yoga7-speaker-boot-fix.service << 'UNIT'
 [Unit]
 Description=yoga7 bass speaker on
-After=tlp.service
+After=graphical.target suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target
 [Service]
 ExecStart=/bin/bash -c '/usr/sbin/i2cset -y 3 0x48 0x2 0 && /usr/sbin/i2cset -y 3 0x48 0x3 0'
 [Install]
-WantedBy=default.target
-UNIT
+WantedBy=graphical.target suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target
 ```
 
-### Make sure to have it working after resuming from sleep/hibernation
-
-```
-cat > /lib/systemd/system-sleep/yoga7-speaker-sleep-fix << 'SH'
-#!/bin/bash
-if [[ $1 == "post" ]]; then
-  /usr/sbin/i2cset -y 3 0x48 0x2 0 && /usr/sbin/i2cset -y 3 0x48 0x3 0
-fi
-SH
-```
 and make it executable:
 
 `chmod +x /lib/systemd/system-sleep/yoga7-speaker-sleep-fix`
@@ -62,7 +51,8 @@ CONF
 
 ### Enable, start and reload:
 ```
-systemctl enable --now tlp.service
 systemctl daemon-reload
 systemctl enable --now yoga7-speaker-boot-fix.service
 ```
+
+_See also [issue #3](https://github.com/tomsom/yoga-linux/issues/3)_
