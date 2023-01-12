@@ -1,6 +1,6 @@
 # Hello there!
 ## For now this wiki contains instructions on: 
-### [🖝 Installation](../Installation)
+### [🖝 Installation](./Installation)
 An extensive installation guide for Fedora 36 (including full disk encryption and (encrypted) swap partition for hibernation).
 
 ***
