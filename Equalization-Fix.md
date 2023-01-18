@@ -29,4 +29,4 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/JackHack96/PulseEffects-
 
 ***
 
-_Thanks to [@Okazakee](https://github.com/Okazakee/) for providing this artice <3_
+_Thanks to [@Okazakee](https://github.com/Okazakee/) for providing this article <3_
