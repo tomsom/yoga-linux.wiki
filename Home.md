@@ -8,8 +8,20 @@ An extensive installation guide for Fedora 36 (including full disk encryption an
 With Kernel 6.1(or higher) comes support for the keyboard, s2idle and the mic. While waiting for fedora workstation to update to 6.1 it's easy go up manually.
 
 ***
+### [🖝 Enable AMD P-state](./wiki/Pstate-Fix)
+This fix will bring better cpu frequency scaling and much better thermals/batterylife.
+
+***
+### [🖝 Enable AMD GPU Hardware Acceleration](./wiki/Vaapi-Fix)
+This fix will enable va-api codecs for gpu, this way video playback decoding in browsers/apps will be taken on by gpu and not cpu, thus bringing better thermals/batterylife.
+
+***
 ### [🖝 Audio Fix](./wiki/Audio-Fix)
 While not perfect nor permanent this fix will make the audio at least bearable. It will switch the audio output from the upper tweeters to the down firing woofers.
+
+***
+### [🖝 Equalization Fix](./wiki/Equalization-Fix)
+This fix will enhance audio quality from the speakers.
 
 ***
 ### [🖝 Autorotation](./wiki/Autorotation)
