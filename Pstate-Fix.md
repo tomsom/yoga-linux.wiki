@@ -21,4 +21,4 @@ grubby --update-kernel DEFAULT --args "amd_pstate=passive"
 
 ***
 
-_Thanks to [@Okazakee](https://github.com/Okazakee/) for this artice <3_
+_Thanks to [@Okazakee](https://github.com/Okazakee/) for providing this artice <3_
