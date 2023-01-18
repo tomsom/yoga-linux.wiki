@@ -33,13 +33,11 @@ After=graphical.target suspend.target hibernate.target hybrid-sleep.target suspe
 ExecStart=/bin/bash -c '/usr/sbin/i2cset -y 3 0x48 0x2 0 && /usr/sbin/i2cset -y 3 0x48 0x3 0'
 [Install]
 WantedBy=graphical.target suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target
-
-UNIT
 ```
 
 and make it executable:
 
-`chmod +x /lib/systemd/system-sleep/yoga7-speaker-sleep-fix`
+`chmod +x /etc/systemd/system/yoga7-speaker-boot-fix.service`
 
 ### Disable sound power management:
 
