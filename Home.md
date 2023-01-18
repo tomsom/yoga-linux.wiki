@@ -4,8 +4,8 @@
 An extensive installation guide for Fedora 36 (including full disk encryption and (encrypted) swap partition for hibernation).
 
 ***
-### [🖝 Upgrade to Kernel 6.1](./wiki/Kernel-Upgrade)
-With Kernel 6.1(or higher) comes support for the keyboard, s2idle and the mic. While waiting for fedora workstation to update to 6.1 it's easy go up manually.
+### [🖝 ~~Upgrade to Kernel 6.1~~](./wiki/Kernel-Upgrade)
+Not necessary anymore; Fedora ships 6.1+ ootb now
 
 ***
 ### [🖝 Enable AMD P-state](./wiki/Pstate-Fix)
