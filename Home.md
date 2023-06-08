@@ -1,30 +1,30 @@
 # Hello there!
 ## For now this wiki contains instructions on: 
-### [🖝 Installation](./wiki/Installation)
+### [🖝 Installation](./Installation)
 An extensive installation guide for Fedora 36 (including full disk encryption and (encrypted) swap partition for hibernation).
 
 ***
-### [🖝 ~~Upgrade to Kernel 6.1~~](./wiki/Kernel-Upgrade)
+### [🖝 ~~Upgrade to Kernel 6.1~~](./Kernel-Upgrade)
 Not necessary anymore; Fedora ships 6.1+ ootb now
 
 ***
-### [🖝 Enable AMD P-state](./wiki/Pstate-Fix)
+### [🖝 Enable AMD P-state](./Pstate-Fix)
 This fix will bring better cpu frequency scaling and much better thermals/batterylife.
 
 ***
-### [🖝 Enable AMD GPU Hardware Acceleration](./wiki/Vaapi-Fix)
+### [🖝 Enable AMD GPU Hardware Acceleration](./Vaapi-Fix)
 This fix will enable va-api codecs for gpu, this way video playback decoding in browsers/apps will be taken on by gpu and not cpu, thus bringing better thermals/batterylife.
 
 ***
-### [🖝 Audio Fix](./wiki/Audio-Fix)
+### [🖝 Audio Fix](./Audio-Fix)
 While not perfect nor permanent this fix will make the audio at least bearable. It will switch the audio output from the upper tweeters to the down firing woofers.
 
 ***
-### [🖝 Equalization Fix](./wiki/Equalization-Fix)
+### [🖝 Equalization Fix](./Equalization-Fix)
 This fix will enhance audio quality from the speakers.
 
 ***
-### [🖝 Autorotation](./wiki/Autorotation)
+### [🖝 Autorotation](./Autorotation)
 Does not work out of the box in Gnome. It can be fixed with a Gnome extension.
 
 <!--
