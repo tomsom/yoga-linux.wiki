@@ -2,6 +2,8 @@ This fix will bring better cpu frequency scaling and much better thermals/batter
 
 _Note: Make sure to be on linux 6.1+ kernel before proceeding!_
 
+_Another Note: This will hopefully be fixed soon with Kernel 6.5+. Updates follow then :)_
+
 ## In summary
 
 `sudo su` and execute following steps:
